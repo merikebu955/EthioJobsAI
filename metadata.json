@@ -1,0 +1,8 @@
+{
+  "name": "EthioJobs AI Coach",
+  "description": "An AI-powered career platform helping Ethiopian students and graduates with CV analysis, interview prep, and career guidance.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
